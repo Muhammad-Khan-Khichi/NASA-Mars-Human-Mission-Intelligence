@@ -1,0 +1,14 @@
+{
+  "source": "NASA Technical Reports Server (NTRS)",
+  "source_homepage": "https://ntrs.nasa.gov",
+  "api_docs": "https://ntrs.nasa.gov/api/openapi/",
+  "generated_at_utc": "2026-11-24T10:58:13Z",
+  "unique_records": 110,
+  "pdfs_downloaded": 9,
+  "max_per_query": 5,
+  "max_downloads": 10,
+  "max_checks": 20,
+  "records_checked_for_pdf": 10,
+  "errors": 4,
+  "note": "Public records only. A search result does not guarantee a downloadable full-text PDF."
+}
