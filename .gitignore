@@ -9,3 +9,6 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+# NASA research dataset (keep PDFs local, not in Git)
+data/pdfs/
