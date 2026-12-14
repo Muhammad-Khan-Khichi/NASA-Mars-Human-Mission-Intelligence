@@ -1,0 +1,68 @@
+{
+  "01_mission_architecture": {
+    "records": 23,
+    "pdfs": 20,
+    "no_pdf": 3,
+    "failed": 0
+  },
+  "02_space_transportation": {
+    "records": 30,
+    "pdfs": 24,
+    "no_pdf": 6,
+    "failed": 0
+  },
+  "03_life_support": {
+    "records": 36,
+    "pdfs": 27,
+    "no_pdf": 9,
+    "failed": 0
+  },
+  "04_human_health": {
+    "records": 35,
+    "pdfs": 27,
+    "no_pdf": 8,
+    "failed": 0
+  },
+  "05_radiation_protection": {
+    "records": 22,
+    "pdfs": 14,
+    "no_pdf": 8,
+    "failed": 0
+  },
+  "06_mars_habitat": {
+    "records": 23,
+    "pdfs": 16,
+    "no_pdf": 7,
+    "failed": 0
+  },
+  "07_isru_resources": {
+    "records": 28,
+    "pdfs": 18,
+    "no_pdf": 10,
+    "failed": 0
+  },
+  "08_landing_systems": {
+    "records": 52,
+    "pdfs": 20,
+    "no_pdf": 32,
+    "failed": 0
+  },
+  "09_communication": {
+    "records": 67,
+    "pdfs": 26,
+    "no_pdf": 41,
+    "failed": 0
+  },
+  "10_mars_environment": {
+    "records": 60,
+    "pdfs": 26,
+    "no_pdf": 34,
+    "failed": 0
+  },
+  "11_emergency_operations": {
+    "records": 7,
+    "pdfs": 2,
+    "no_pdf": 4,
+    "failed": 0
+  }
+}
